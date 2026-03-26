@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Tasks</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="layout">
+
+<aside class="sidebar">
+  <div class="logo">SoftAlert</div>
+  <div class="nav-item">Dashboard</div>
+  <div class="nav-item active">Tasks</div>
+  <div class="nav-item">Calendar</div>
+  <div class="nav-item">Users</div>
+</aside>
+
+<main class="main">
+
+<div class="header">
+  <h1>Tasks</h1>
+</div>
+
+<!-- FILTER -->
+<div class="card filter">
+  <select name="filterTasks" id="">
+    <option value="Im">Im</option>
+    <option value="dali">dali</option>
+    <option value="reding">reding</option> 
+  </select>
+</div>
+
+<div class="grid">
+
+  <!-- MAIN TASKS -->
+  <div class="card">
+
+    <div class="task">
+      <div>
+        <h3>Fix login bug</h3>
+        <p>Auth middleware issue</p>
+      </div>
+
+      <div class="task-actions">
+        <span class="status in-progress">In progress</span>
+        <button class="btn small">Edit</button>
+        <button class="btn small success">Done</button>
+        <button class="btn small danger">Delete</button>
+      </div>
+    </div>
+
+    <div class="task">
+      <div>
+        <h3>Update UI</h3>
+        <p>Dashboard redesign</p>
+      </div>
+
+      <div class="task-actions">
+        <span class="status done">Done</span>
+        <button class="btn small">Edit</button>
+        <button class="btn small success">Done</button>
+        <button class="btn small danger">Delete</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DEADLINE TASKS -->
+  <div class="card">
+    <h2>Urgent</h2>
+
+    <div class="task small-task">
+      <span>Deploy server</span>
+      <span class="status overdue">Overdue</span>
+    </div>
+
+    <div class="task small-task">
+      <span>Fix crash</span>
+      <span class="status overdue">Today</span>
+    </div>
+
+  </div>
+
+</div>
+
+</main>
+</div>
+
+</body>
+</html>

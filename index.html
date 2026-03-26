@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Company Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">SoftAlert</div>
+    <nav>
+      <div class="nav-item active">Dashboard</div>
+      <div class="nav-item">Tasks</div>
+      <div class="nav-item">Calendar</div>
+      <div class="nav-item">Users</div>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <div class="header">
+      <h1>Company Dashboard</h1>
+    </div>
+
+    <!-- KPI -->
+    <div class="kpi-grid">
+      <div class="kpi">
+        <h3>Active Tasks</h3>
+        <p>34</p>
+      </div>
+      <div class="kpi">
+        <h3>Completed</h3>
+        <p>128</p>
+      </div>
+      <div class="kpi">
+        <h3>Overdue</h3>
+        <p class="danger">6</p>
+      </div>
+      <div class="kpi">
+        <h3>Employees</h3>
+        <p>12</p>
+      </div>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="left">
+
+        <!-- Company Info -->
+        <div class="card">
+          <h2>Company Info</h2>
+
+          <div class="field">
+            <span>Name</span>
+            <span>SoftAlert</span>
+          </div>
+
+          <div class="field">
+            <span>Industry</span>
+            <span>IT / Task Management</span>
+          </div>
+
+          <div class="field">
+            <span>Founded</span>
+            <span>2026</span>
+          </div>
+        </div>
+
+        <!-- Tasks Summary -->
+        <div class="card">
+          <h2>Tasks Summary</h2>
+
+          <div class="field">
+            <span>In Progress</span>
+            <span>18</span>
+          </div>
+
+          <div class="field">
+            <span>Completed Today</span>
+            <span>9</span>
+          </div>
+
+          <div class="field">
+            <span>Overdue Tasks</span>
+            <span class="danger">6</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT USERS -->
+      <div class="card users">
+        <h2>Employees</h2>
+
+        <div class="user active">John Doe — Manager</div>
+        <div class="user">Anna Smith — Developer</div>
+        <div class="user">Mike Ross — QA</div>
+        <div class="user">Sarah Lee — Designer</div>
+        <div class="user">Alex Brown — DevOps</div>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
